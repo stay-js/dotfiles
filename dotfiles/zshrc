@@ -30,8 +30,7 @@ alias p='cd ~/Projects'
 # trash
 alias rm='trash'
 
-# open vscode faster
-alias c="open $1 -a 'Visual Studio Code'"
+alias c="/Applications/RSCode.app/Contents/Resources/app/bin/code"
 
 # git
 alias ga='git add'
@@ -108,3 +107,8 @@ case ":$PATH:" in
   *) export PATH="$PNPM_HOME/bin:$PATH" ;;
 esac
 # pnpm end
+
+[ -f "/Users/stay/.ghcup/env" ] && . "/Users/stay/.ghcup/env" # ghcup-env
+
+# Added by Antigravity CLI installer
+export PATH="/Users/stay/.local/bin:$PATH"
