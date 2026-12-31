@@ -2,6 +2,7 @@ tap "cargo-lambda/tap", "https://github.com/cargo-lambda/homebrew-tap.git", trus
 tap "homebrew/bundle"
 tap "homebrew/services"
 tap "planetscale/tap"
+tap "powershell/tap"
 tap "terror/tap"
 # Cryptography and SSL/TLS Toolkit
 brew "openssl@3"
@@ -51,6 +52,8 @@ brew "serverless"
 brew "sl"
 # CLI tool that moves files or folder to the trash
 brew "trash", link: true
+# Convert HTML to PDF
+brew "weasyprint"
 # Download YouTube videos from the command-line
 brew "youtube-dl"
 # High-performance theorem prover
@@ -61,6 +64,8 @@ brew "zig"
 brew "cargo-lambda/tap/cargo-lambda"
 # The PlanetScale CLI
 brew "planetscale/tap/pscale", trusted: true
+# Formula to install PowerShell
+brew "powershell/tap/powershell", trusted: true
 # Language server for just
 brew "terror/tap/just-lsp", trusted: true
 # Enable Windows-like alt-tab
@@ -75,6 +80,8 @@ cask "brave-browser"
 cask "bruno"
 # Hardware benchmarking utility
 cask "cinebench"
+# Anthropic's official Claude AI desktop app
+cask "claude"
 # Universal database tool and SQL client
 cask "dbeaver-community"
 # Collaborative team software
@@ -123,6 +130,8 @@ cask "rectangle"
 cask "rider"
 # Emoji picker optimised for blind people
 cask "rocket"
+# Code editor
+cask "rscode"
 # Rust IDE
 cask "rustrover"
 # Screenshot measurement and annotation tool
@@ -133,6 +142,8 @@ cask "slack"
 cask "spotify"
 # System monitor for the menu bar
 cask "stats"
+# Tool to disable temporal dithering on Apple Silicon Macs
+cask "stillcolor"
 # Disposable email client
 cask "tempbox"
 # Tool to hide menu bar icons
@@ -145,7 +156,6 @@ cask "warp"
 cask "zed"
 # Gecko based web browser
 cask "zen"
-vscode "akamud.vscode-theme-onelight"
 vscode "anthropic.claude-code"
 vscode "astro-build.astro-vscode"
 vscode "bmewburn.vscode-intelephense-client"
@@ -154,43 +164,32 @@ vscode "britesnow.vscode-toggle-quotes"
 vscode "cardinal90.multi-cursor-case-preserve"
 vscode "christian-kohler.path-intellisense"
 vscode "dbaeumer.vscode-eslint"
-vscode "dhershman.theme-dusty-light"
 vscode "docker.docker"
-vscode "dsznajder.es7-react-js-snippets"
 vscode "eamodio.gitlens"
 vscode "esbenp.prettier-vscode"
 vscode "fill-labs.dependi"
 vscode "formulahendry.auto-close-tag"
 vscode "formulahendry.auto-rename-tag"
 vscode "foxundermoon.shell-format"
-vscode "github.remotehub"
-vscode "github.vscode-github-actions"
-vscode "github.vscode-pull-request-github"
-vscode "glenn2223.live-sass"
 vscode "golang.go"
+vscode "haskell.haskell"
+vscode "haskell.language-haskell"
 vscode "irongeek.vscode-env"
 vscode "laravel.vscode-laravel"
 vscode "meganrogge.template-string-converter"
 vscode "mflo999.lintel"
 vscode "ms-azuretools.vscode-containers"
-vscode "ms-azuretools.vscode-docker"
-vscode "ms-dotnettools.vscode-dotnet-pack"
-vscode "ms-dotnettools.vscode-dotnet-runtime"
 vscode "ms-playwright.playwright"
 vscode "ms-python.debugpy"
 vscode "ms-python.python"
 vscode "ms-python.vscode-pylance"
-vscode "ms-toolsai.jupyter"
-vscode "ms-toolsai.jupyter-keymap"
-vscode "ms-toolsai.jupyter-renderers"
-vscode "ms-toolsai.vscode-jupyter-cell-tags"
-vscode "ms-toolsai.vscode-jupyter-slideshow"
-vscode "ms-vscode-remote.remote-containers"
 vscode "ms-vscode-remote.remote-ssh"
 vscode "ms-vscode-remote.remote-ssh-edit"
-vscode "ms-vscode-remote.remote-wsl"
 vscode "ms-vscode.azure-repos"
-vscode "ms-vscode.makefile-tools"
+vscode "ms-vscode.cpptools"
+vscode "ms-vscode.cpptools-extension-pack"
+vscode "ms-vscode.cpptools-themes"
+vscode "ms-vscode.powershell"
 vscode "ms-vscode.remote-explorer"
 vscode "ms-vscode.remote-repositories"
 vscode "ms-vsliveshare.vsliveshare"
@@ -199,27 +198,18 @@ vscode "oderwat.indent-rainbow"
 vscode "open-southeners.laravel-pint"
 vscode "pkief.material-icon-theme"
 vscode "pmndrs.pmndrs"
-vscode "prisma.prisma"
-vscode "rapidapi.vscode-rapidapi-client"
-vscode "rapidapi.vscode-services"
 vscode "redhat.vscode-yaml"
 vscode "ritwickdey.liveserver"
 vscode "rust-lang.rust-analyzer"
 vscode "salihdevs.container-tool-plus"
-vscode "selemondev.shadcn-vue"
 vscode "steoates.autoimport"
 vscode "streetsidesoftware.code-spell-checker"
 vscode "syler.sass-indented"
 vscode "tamasfe.even-better-toml"
 vscode "tomoki1207.pdf"
-vscode "torresgol10.bootstrap-class-autocomplete"
 vscode "usernamehw.errorlens"
 vscode "vadimcn.vscode-lldb"
-vscode "vscodevim.vim"
-vscode "vue.volar"
 vscode "yoavbls.pretty-ts-errors"
-vscode "yzane.markdown-pdf"
-vscode "zhuangtongfa.material-theme"
 go "golang.org/x/tools/gopls"
 go "honnef.co/go/tools/cmd/staticcheck"
 npm "corepack"
